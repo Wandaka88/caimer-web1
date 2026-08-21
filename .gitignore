@@ -1,0 +1,7 @@
+# OS generated files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local server files (optional, but let's keep serve.js since it's a helpful static server)
+# node_modules/
